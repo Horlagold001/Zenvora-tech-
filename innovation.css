@@ -1,0 +1,441 @@
+
+/* =========================================
+   ZENVORA TECH HUB
+   INNOVATION PAGE STYLESHEET
+========================================= */
+
+.innovation-hero {
+  position: relative;
+  min-height: 650px;
+  padding: 190px 0 130px;
+  background: #0B1B30;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.innovation-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.innovation-hero .eyebrow {
+  color: #78ACF4;
+}
+
+.innovation-hero h1 {
+  margin: 25px 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.12;
+  font-weight: 800;
+}
+
+.innovation-hero h1 span {
+  display: block;
+  color: #78ACF4;
+}
+
+.innovation-hero p {
+  max-width: 620px;
+  color: #C5D0DF;
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.innovation-hero-decoration {
+  position: absolute;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 430px;
+  height: 430px;
+  opacity: 0.65;
+}
+
+.innovation-orbit {
+  position: absolute;
+  border: 1px solid rgba(120, 172, 244, 0.3);
+  border-radius: 50%;
+  inset: 0;
+}
+
+.innovation-orbit.orbit-two {
+  inset: 55px;
+  border-color: rgba(120, 172, 244, 0.5);
+}
+
+.innovation-orbit-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 130px;
+  height: 130px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #3978D5;
+  color: #ffffff;
+  font-family: 'Manrope', sans-serif;
+  font-size: 65px;
+  font-weight: 800;
+  box-shadow: 0 0 70px rgba(57, 120, 213, 0.45);
+}
+
+
+/* INNOVATION APPROACH */
+
+.innovation-approach {
+  background: #ffffff;
+}
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-top: 55px;
+}
+
+.approach-card {
+  padding: 32px 25px;
+  background: #F4F7FB;
+  border: 1px solid #E5ECF5;
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.approach-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(20, 45, 78, 0.08);
+}
+
+.approach-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  background: #E1ECFC;
+  color: #3978D5;
+  font-weight: 800;
+}
+
+.approach-card h3 {
+  margin-bottom: 14px;
+  color: #142D4E;
+  font-family: 'Manrope', sans-serif;
+  font-size: 19px;
+}
+
+.approach-card p {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* AREAS OF EXPLORATION */
+
+.exploration-section {
+  background: #F4F7FB;
+}
+
+.exploration-heading {
+  max-width: 650px;
+  margin-bottom: 45px;
+}
+
+.exploration-heading h2 {
+  margin: 18px 0;
+  color: #142D4E;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.2;
+}
+
+.exploration-heading h2 span {
+  color: #3978D5;
+}
+
+.exploration-heading p {
+  color: #64748B;
+  line-height: 1.8;
+}
+
+.exploration-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.exploration-card {
+  padding: 38px;
+  background: #ffffff;
+  border: 1px solid #E5ECF5;
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.exploration-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(20, 45, 78, 0.07);
+}
+
+.exploration-card > span {
+  color: #3978D5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.exploration-card h3 {
+  margin: 20px 0 13px;
+  color: #142D4E;
+  font-family: 'Manrope', sans-serif;
+  font-size: 23px;
+}
+
+.exploration-card p {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* OUR PHILOSOPHY */
+
+.innovation-philosophy {
+  background: #ffffff;
+}
+
+.philosophy-layout {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.philosophy-content h2 {
+  margin: 20px 0;
+  color: #142D4E;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.2;
+}
+
+.philosophy-content h2 span {
+  color: #3978D5;
+}
+
+.philosophy-content p {
+  margin-bottom: 18px;
+  color: #64748B;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.philosophy-visual {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.philosophy-circle {
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  border: 1px solid rgba(57, 120, 213, 0.25);
+  border-radius: 50%;
+}
+
+.philosophy-circle.circle-two {
+  width: 240px;
+  height: 240px;
+  border-color: rgba(57, 120, 213, 0.4);
+}
+
+.philosophy-circle.circle-three {
+  width: 170px;
+  height: 170px;
+  border-color: rgba(57, 120, 213, 0.6);
+}
+
+.philosophy-center {
+  position: relative;
+  z-index: 2;
+  width: 125px;
+  height: 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #142D4E;
+  color: #ffffff;
+  box-shadow: 0 15px 40px rgba(20, 45, 78, 0.2);
+}
+
+.philosophy-center span {
+  font-family: 'Manrope', sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.philosophy-center small {
+  color: #78ACF4;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+
+/* INNOVATION CTA */
+
+.innovation-cta {
+  background: #F4F7FB;
+}
+
+.innovation-cta-content {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.innovation-cta-content h2 {
+  margin: 20px 0;
+  color: #142D4E;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.2;
+}
+
+.innovation-cta-content h2 span {
+  color: #3978D5;
+}
+
+.innovation-cta-content p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  color: #64748B;
+  line-height: 1.9;
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+
+  .innovation-hero-decoration {
+    right: -150px;
+    opacity: 0.3;
+  }
+
+  .approach-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .philosophy-layout {
+    gap: 35px;
+  }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 767px) {
+
+  .innovation-hero {
+    min-height: auto;
+    padding: 145px 0 85px;
+  }
+
+  .innovation-hero h1 {
+    font-size: 42px;
+  }
+
+  .innovation-hero p {
+    font-size: 15px;
+  }
+
+  .innovation-hero-decoration {
+    width: 280px;
+    height: 280px;
+    right: -150px;
+    top: 65%;
+    opacity: 0.2;
+  }
+
+  .innovation-orbit-center {
+    width: 90px;
+    height: 90px;
+    font-size: 45px;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 35px;
+  }
+
+  .approach-card {
+    padding: 27px 23px;
+  }
+
+  .exploration-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .exploration-card {
+    padding: 28px 23px;
+  }
+
+  .exploration-card h3 {
+    font-size: 20px;
+  }
+
+  .philosophy-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .philosophy-visual {
+    min-height: 300px;
+  }
+
+  .philosophy-circle {
+    width: 260px;
+    height: 260px;
+  }
+
+  .philosophy-circle.circle-two {
+    width: 205px;
+    height: 205px;
+  }
+
+  .philosophy-circle.circle-three {
+    width: 145px;
+    height: 145px;
+  }
+
+  .philosophy-center {
+    width: 105px;
+    height: 105px;
+  }
+
+  .philosophy-center span {
+    font-size: 40px;
+  }
+
+  .innovation-cta-content h2 {
+    font-size: 34px;
+  }
+
+}

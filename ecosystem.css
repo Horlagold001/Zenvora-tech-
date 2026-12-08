@@ -1,0 +1,494 @@
+
+/* =========================================
+   ZENVORA TECH HUB
+   ECOSYSTEM PAGE STYLESHEET
+========================================= */
+
+/* HERO SECTION */
+
+.ecosystem-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 180px 0 110px;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 85% 30%, rgba(57,120,213,.25), transparent 35%),
+    linear-gradient(120deg, #0B1B30, #142D4E 65%, #1B3C64);
+}
+
+.ecosystem-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+}
+
+.ecosystem-eyebrow {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: #78ACF4;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.ecosystem-hero h1 {
+  max-width: 800px;
+  margin-bottom: 25px;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.ecosystem-hero h1 span {
+  color: #78ACF4;
+}
+
+.ecosystem-hero p {
+  max-width: 650px;
+  margin-bottom: 35px;
+  color: #C4D2E4;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+
+/* INTRODUCTION */
+
+.ecosystem-intro {
+  padding: 95px 0;
+  text-align: center;
+  background: #ffffff;
+}
+
+.ecosystem-intro .container {
+  max-width: 850px;
+}
+
+.ecosystem-intro h2 {
+  margin-bottom: 22px;
+  color: #142D4E;
+  font-family: Manrope, sans-serif;
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.ecosystem-intro h2 span {
+  color: #3978D5;
+}
+
+.ecosystem-intro p {
+  color: #64748B;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+
+/* PRODUCTS SECTION */
+
+.ecosystem-products {
+  padding: 100px 0;
+  background: #F4F7FB;
+}
+
+.ecosystem-heading {
+  max-width: 650px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.ecosystem-heading h2 {
+  margin-bottom: 15px;
+  color: #142D4E;
+  font-family: Manrope, sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.ecosystem-heading p {
+  color: #64748B;
+  font-size: 16px;
+}
+
+
+/* INDIVIDUAL PRODUCT */
+
+.product-detail {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+  align-items: center;
+  margin-bottom: 45px;
+  padding: 50px;
+  background: #ffffff;
+  border: 1px solid #E4EAF2;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(20,45,78,.04);
+}
+
+.product-detail:last-child {
+  margin-bottom: 0;
+}
+
+.reverse-product .product-visual {
+  order: 2;
+}
+
+.reverse-product .product-information {
+  order: 1;
+}
+
+
+/* PRODUCT VISUAL */
+
+.product-visual {
+  position: relative;
+  display: flex;
+  min-height: 310px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 18px;
+  background:
+    radial-gradient(circle, rgba(57,120,213,.25), transparent 60%),
+    linear-gradient(145deg, #0B1B30, #142D4E);
+}
+
+.zenpay-visual {
+  background:
+    radial-gradient(circle, rgba(72,190,165,.22), transparent 60%),
+    linear-gradient(145deg, #102B39, #142D4E);
+}
+
+.zenchat-visual {
+  background:
+    radial-gradient(circle, rgba(151,130,245,.23), transparent 60%),
+    linear-gradient(145deg, #211C45, #142D4E);
+}
+
+.product-symbol {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  width: 105px;
+  height: 105px;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: linear-gradient(145deg, #3978D5, #78ACF4);
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 27px;
+  box-shadow: 0 15px 45px rgba(57,120,213,.35);
+  font-family: Manrope, sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.zenpay-visual .product-symbol {
+  background: linear-gradient(145deg, #248F83, #63D4B4);
+}
+
+.zenchat-visual .product-symbol {
+  background: linear-gradient(145deg, #6555C8, #A18CF4);
+}
+
+
+/* PRODUCT ORBITS */
+
+.product-orbit {
+  position: absolute;
+  border: 1px solid rgba(120,172,244,.25);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  width: 190px;
+  height: 190px;
+}
+
+.orbit-two {
+  width: 255px;
+  height: 255px;
+}
+
+.orbit-three {
+  width: 320px;
+  height: 320px;
+}
+
+
+/* PRODUCT INFORMATION */
+
+.product-information {
+  min-width: 0;
+}
+
+.product-status {
+  display: inline-block;
+  margin-bottom: 22px;
+  padding: 8px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.existing {
+  color: #18794E;
+  background: #E7F7EF;
+}
+
+.developing {
+  color: #2460B5;
+  background: #EAF2FF;
+}
+
+.planned {
+  color: #7553B8;
+  background: #F1EBFF;
+}
+
+.product-category {
+  display: block;
+  margin-bottom: 12px;
+  color: #3978D5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.product-information h3 {
+  margin-bottom: 17px;
+  color: #142D4E;
+  font-family: Manrope, sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.product-information p {
+  margin-bottom: 23px;
+  color: #64748B;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+
+/* PRODUCT FEATURES */
+
+.product-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 27px;
+}
+
+.product-features span {
+  padding: 9px 12px;
+  color: #39516D;
+  background: #F4F7FB;
+  border: 1px solid #E4EAF2;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* PRODUCT BUTTONS */
+
+.ecosystem-products .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.ecosystem-products .btn-outline {
+  padding: 13px 24px;
+  color: #3978D5;
+  background: #ffffff;
+  border: 1px solid #3978D5;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: .25s ease;
+}
+
+.ecosystem-products .btn-outline:hover {
+  color: #ffffff;
+  background: #3978D5;
+}
+
+
+/* CLOSING SECTION */
+
+.ecosystem-closing {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0;
+  color: #ffffff;
+  text-align: center;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(57,120,213,.25), transparent 35%),
+    linear-gradient(120deg, #0B1B30, #142D4E);
+}
+
+.ecosystem-closing .container {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+}
+
+.ecosystem-closing h2 {
+  margin-bottom: 22px;
+  font-family: Manrope, sans-serif;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.ecosystem-closing h2 span {
+  color: #78ACF4;
+}
+
+.ecosystem-closing p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: #C4D2E4;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .product-detail {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 35px;
+  }
+
+  .reverse-product .product-visual,
+  .reverse-product .product-information {
+    order: initial;
+  }
+
+  .product-visual {
+    min-height: 280px;
+  }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+  .ecosystem-hero {
+    padding: 130px 0 75px;
+  }
+
+  .ecosystem-hero h1 {
+    font-size: 40px;
+    letter-spacing: -1.5px;
+  }
+
+  .ecosystem-hero p {
+    font-size: 15px;
+  }
+
+  .ecosystem-intro,
+  .ecosystem-products {
+    padding: 70px 0;
+  }
+
+  .ecosystem-intro h2,
+  .ecosystem-heading h2 {
+    font-size: 31px;
+  }
+
+  .ecosystem-heading {
+    margin-bottom: 40px;
+  }
+
+  .product-detail {
+    gap: 28px;
+    margin-bottom: 25px;
+    padding: 22px;
+    border-radius: 17px;
+  }
+
+  .product-visual {
+    min-height: 245px;
+  }
+
+  .product-symbol {
+    width: 85px;
+    height: 85px;
+    font-size: 33px;
+    border-radius: 22px;
+  }
+
+  .orbit-three {
+    width: 280px;
+    height: 280px;
+  }
+
+  .product-information h3 {
+    font-size: 30px;
+  }
+
+  .product-information p {
+    font-size: 14px;
+  }
+
+  .product-features {
+    gap: 7px;
+  }
+
+  .product-features span {
+    font-size: 10px;
+  }
+
+  .ecosystem-products .btn {
+    width: 100%;
+  }
+
+  .ecosystem-closing {
+    padding: 75px 0;
+  }
+
+  .ecosystem-closing h2 {
+    font-size: 34px;
+  }
+
+  .ecosystem-closing p {
+    font-size: 15px;
+  }
+
+}
+
+
+/* SMALL PHONES */
+
+@media (max-width: 420px) {
+
+  .ecosystem-hero h1 {
+    font-size: 35px;
+  }
+
+  .product-detail {
+    padding: 18px;
+  }
+
+  .product-visual {
+    min-height: 220px;
+  }
+
+  .ecosystem-closing h2 {
+    font-size: 30px;
+  }
+
+}

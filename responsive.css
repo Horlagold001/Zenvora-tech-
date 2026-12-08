@@ -1,0 +1,557 @@
+
+/* =========================================
+   ZENVORA TECH HUB
+   RESPONSIVE STYLESHEET
+========================================= */
+
+
+/* =========================================
+   TABLETS AND SMALL LAPTOPS
+========================================= */
+
+@media (max-width: 1024px) {
+
+  .container {
+    width: min(100% - 48px, 900px);
+  }
+
+  .main-nav {
+    gap: 20px;
+  }
+
+  .hero-layout {
+    gap: 25px;
+  }
+
+  .hero-visual {
+    min-height: 390px;
+  }
+
+  .ecosystem-grid,
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* =========================================
+   TABLETS AND MOBILE NAVIGATION
+========================================= */
+
+@media (max-width: 900px) {
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 22px 24px;
+    background: #ffffff;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    border-top: 1px solid #E4EAF2;
+    box-shadow: 0 15px 25px rgba(11, 27, 48, 0.10);
+    z-index: 1000;
+  }
+
+  .main-nav.active {
+    display: flex;
+  }
+
+  .main-nav a {
+    padding: 14px 0;
+    border-bottom: 1px solid #E4EAF2;
+  }
+
+  .main-nav .nav-cta {
+    margin-top: 15px;
+    text-align: center;
+    border-bottom: none;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    max-width: 750px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .intro-layout,
+  .innovation-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .innovation-visual {
+    order: 2;
+  }
+}
+
+
+/* =========================================
+   MOBILE PHONES
+========================================= */
+
+@media (max-width: 767px) {
+
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .section {
+    padding: 75px 0;
+  }
+
+  .site-header {
+    height: 72px;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .hero {
+    padding: 75px 0 55px;
+  }
+
+  .hero-layout {
+    gap: 25px;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 9vw, 54px);
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-visual {
+    min-height: 310px;
+    transform: scale(0.88);
+    transform-origin: center top;
+    margin-bottom: -30px;
+  }
+
+  .hero-visual .orbit {
+    max-width: 100%;
+  }
+
+  .hero-visual .floating-card {
+    transform: scale(0.82);
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .section-heading p {
+    font-size: 15px;
+  }
+
+  .intro-layout {
+    gap: 25px;
+  }
+
+  .ecosystem-grid,
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ecosystem-card,
+  .service-card {
+    padding: 25px;
+  }
+
+  .innovation-layout {
+    gap: 30px;
+  }
+
+  .partnership-section {
+    padding: 65px 0;
+  }
+
+  .partnership-section h2 {
+    font-size: 32px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE PHONES
+========================================= */
+
+@media (max-width: 420px) {
+
+  .container {
+    width: calc(100% - 30px);
+  }
+
+  .hero {
+    padding-top: 60px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-visual {
+    min-height: 270px;
+    transform: scale(0.78);
+    margin-bottom: -55px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .ecosystem-card,
+  .service-card {
+    padding: 21px;
+  }
+
+  .main-nav {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
+
+
+/* =========================================
+   ACCESSIBILITY AND OVERFLOW
+========================================= */
+
+@media (max-width: 767px) {
+
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  img,
+  svg {
+    max-width: 100%;
+  }
+
+  .hero-visual,
+  .innovation-visual {
+    max-width: 100%;
+  }
+}
+
+
+/* =========================================
+   SELECTED PAGE HEADER
+   ABOUT, ECOSYSTEM AND CONTACT
+========================================= */
+
+@media (max-width: 767px) {
+
+  /* HEADER */
+
+  body.about-page .site-header,
+  body.ecosystem-page .site-header,
+  body.contact-page .site-header {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 96px !important;
+    background: #ffffff;
+    z-index: 99999;
+    box-shadow: 0 4px 15px rgba(20, 45, 78, 0.08);
+  }
+
+
+  /* HEADER CONTAINER */
+
+  body.about-page .site-header .header-inner,
+  body.ecosystem-page .site-header .header-inner,
+  body.contact-page .site-header .header-inner {
+    width: calc(100% - 36px) !important;
+max-width: 1200px !important;
+height: 100%;
+margin: 0 auto !important;
+padding: 0 !important;
+
+
+  /* LOGO */
+
+  body.about-page .site-header .logo,
+  body.ecosystem-page .site-header .logo,
+  body.contact-page .site-header .logo {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    flex: 0 1 auto !important;
+    min-width: 0;
+    width: auto !important;
+
+    gap: 12px;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    order: 1;
+    text-decoration: none;
+  }
+
+
+  /* BLUE Z ICON */
+
+  body.about-page .site-header .logo-icon,
+  body.ecosystem-page .site-header .logo-icon,
+  body.contact-page .site-header .logo-icon {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 64px !important;
+    width: 64px !important;
+    height: 64px !important;
+
+    border-radius: 16px;
+    background: linear-gradient(135deg, #3978D5, #142D4E);
+
+    color: #ffffff !important;
+    font-family: Manrope, sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1;
+  }
+
+
+  /* COMPANY NAME */
+
+  body.about-page .site-header .logo-text,
+  body.ecosystem-page .site-header .logo-text,
+  body.contact-page .site-header .logo-text {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+
+    min-width: 0;
+    gap: 3px;
+    white-space: nowrap;
+  }
+
+  body.about-page .site-header .logo-text strong,
+  body.ecosystem-page .site-header .logo-text strong,
+  body.contact-page .site-header .logo-text strong {
+    color: #142D4E !important;
+    font-family: Manrope, sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.2;
+  }
+
+  body.about-page .site-header .logo-text small,
+  body.ecosystem-page .site-header .logo-text small,
+  body.contact-page .site-header .logo-text small {
+    color: #3978D5 !important;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    line-height: 1.4;
+  }
+
+
+  /* HAMBURGER BUTTON */
+
+  body.about-page .site-header .menu-toggle,
+  body.ecosystem-page .site-header .menu-toggle,
+  body.contact-page .site-header .menu-toggle {
+    display: flex !important;
+
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+    gap: 6px;
+
+    margin: 0 !important;
+    padding: 0;
+
+    border: 1px solid #E4EAF2;
+    border-radius: 15px;
+    background: #ffffff;
+
+    order: 2;
+    position: relative;
+    z-index: 100001;
+  }
+
+  body.about-page .site-header .menu-toggle span,
+  body.ecosystem-page .site-header .menu-toggle span,
+  body.contact-page .site-header .menu-toggle span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    border-radius: 5px;
+    background: #142D4E;
+  }
+
+
+  /* DROPDOWN NAVIGATION */
+
+  body.about-page .site-header .main-nav,
+  body.ecosystem-page .site-header .main-nav,
+  body.contact-page .site-header .main-nav {
+    display: none !important;
+
+    position: absolute;
+    top: 100%;
+    left: -18px;
+    right: -18px;
+
+    width: auto;
+    padding: 15px 22px 22px;
+
+    background: #ffffff;
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+
+    border-top: 1px solid #E4EAF2;
+    box-shadow: 0 12px 20px rgba(20, 45, 78, 0.12);
+
+    z-index: 100000;
+  }
+
+  body.about-page .site-header .main-nav.active,
+  body.ecosystem-page .site-header .main-nav.active,
+  body.contact-page .site-header .main-nav.active {
+    display: flex !important;
+  }
+
+
+  /* NAVIGATION LINKS */
+
+  body.about-page .site-header .main-nav a,
+  body.ecosystem-page .site-header .main-nav a,
+  body.contact-page .site-header .main-nav a {
+    display: block;
+    width: 100%;
+    padding: 15px 8px;
+
+    color: #142D4E;
+    border-bottom: 1px solid #E4EAF2;
+    text-decoration: none;
+  }
+
+
+  /* LET'S CONNECT BUTTON INSIDE MENU */
+
+  body.about-page .site-header .main-nav .nav-cta,
+  body.ecosystem-page .site-header .main-nav .nav-cta,
+  body.contact-page .site-header .main-nav .nav-cta {
+    margin-top: 12px;
+    text-align: center;
+
+    background: #3978D5;
+    color: #ffffff;
+
+    border-radius: 8px;
+  }
+
+}
+
+
+/* =========================================
+   VERY SMALL SELECTED-PAGE SCREENS
+========================================= */
+
+@media (max-width: 360px) {
+
+  body.about-page .site-header .header-inner,
+  body.ecosystem-page .site-header .header-inner,
+  body.contact-page .site-header .header-inner {
+    gap: 7px;
+  }
+
+  body.about-page .site-header .logo-icon,
+  body.ecosystem-page .site-header .logo-icon,
+  body.contact-page .site-header .logo-icon {
+    flex-basis: 54px !important;
+    width: 54px !important;
+    height: 54px !important;
+    font-size: 30px;
+  }
+
+  body.about-page .site-header .logo-text strong,
+  body.ecosystem-page .site-header .logo-text strong,
+  body.contact-page .site-header .logo-text strong {
+    font-size: 17px;
+  }
+
+  body.about-page .site-header .logo-text small,
+  body.ecosystem-page .site-header .logo-text small,
+  body.contact-page .site-header .logo-text small {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+
+  body.about-page .site-header .menu-toggle,
+  body.ecosystem-page .site-header .menu-toggle,
+  body.contact-page .site-header .menu-toggle {
+    flex-basis: 56px;
+    width: 56px;
+    height: 56px;
+  }
+}

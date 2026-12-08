@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#142D4E">
+
+  <title>Contact Us | Zenvora Tech Hub</title>
+
+  <meta name="description" content="Get in touch with Zenvora Tech Hub for general enquiries, partnerships, business opportunities and technology discussions.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+
+
+<body>
+
+<!-- SHARED ZENVORA TECH HUB HEADER -->
+
+<header class="site-header">
+  <div class="container nav-wrapper">
+
+    <a href="index.html" class="brand">
+      <span class="brand-symbol">Z</span>
+      <span class="brand-name">
+        ZENVORA
+        <small>TECH HUB</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation"
+      aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="ecosystem.html">Ecosystem</a>
+      <a href="services.html">Services</a>
+      <a href="innovation.html">Innovation</a>
+      <a href="contact.html" class="nav-contact">
+        Let's Connect <span>↗</span>
+      </a>
+    </nav>
+
+  </div>
+</header>
+
+
+
+<main>
+
+  <!-- CONTACT HERO -->
+
+  <section class="contact-hero">
+    <div class="container">
+
+      <div class="contact-hero-content">
+        <span class="section-tag">GET IN TOUCH</span>
+
+        <h1>
+          Let's Start a
+          <span>Conversation.</span>
+        </h1>
+
+        <p>
+          Have a question, an idea, or an opportunity to explore?
+          We'd like to hear from you. Connect with Zenvora Tech Hub
+          and let's explore what's possible.
+        </p>
+
+        <a href="#contact-details" class="contact-hero-link">
+          Explore Contact Options <span>↓</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- CONTACT CONTENT -->
+
+  <section class="contact-section" id="contact-details">
+    <div class="container">
+
+      <div class="contact-heading">
+        <span class="section-tag">CONTACT ZENVORA</span>
+        <h2>How Can We Help You?</h2>
+        <p>
+          Whether you're exploring a partnership, interested in our
+          work, or simply want to make an enquiry, we're open to
+          meaningful conversations.
+        </p>
+      </div>
+
+
+      <div class="contact-layout">
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-information">
+
+          <div class="contact-info-header">
+            <h3>Connect With Us</h3>
+            <p>
+              Reach out to our team through the contact details below.
+            </p>
+          </div>
+
+          <div class="contact-info-card">
+
+            <div class="contact-icon">✉</div>
+
+            <div>
+              <span>Email Address</span>
+              <a href="mailto:zenvoratechhub@gmail.com">
+                zenvoratechhub@gmail.com
+              </a>
+            </div>
+
+          </div>
+
+
+          <div class="contact-info-card">
+
+            <div class="contact-icon">◇</div>
+
+            <div>
+              <span>Company</span>
+              <h4>Zenvora Tech Hub</h4>
+            </div>
+
+          </div>
+
+
+          <div class="contact-info-card">
+
+            <div class="contact-icon">↗</div>
+
+            <div>
+              <span>Explore Our Ecosystem</span>
+              <a href="ecosystem.html">
+                Discover Our Projects
+              </a>
+            </div>
+
+          </div>
+
+
+          <div class="contact-note">
+            <h4>Let's Build Something Meaningful.</h4>
+            <p>
+              We welcome thoughtful ideas, potential collaborations
+              and opportunities that align with our vision of
+              building the future through technology.
+            </p>
+          </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form-wrapper">
+
+          <div class="contact-form-heading">
+            <span class="section-tag">SEND AN ENQUIRY</span>
+            <h3>Tell Us About Your Enquiry</h3>
+            <p>
+              Complete the form below to prepare your message.
+            </p>
+          </div>
+
+
+          
+<form class="contact-form" id="contactForm">
+
+  <div data-fs-success class="form-success">
+    Thank you! Your enquiry has been submitted successfully.
+  </div>
+
+  <div data-fs-error class="form-error">
+    We couldn't submit your enquiry. Please try again.
+  </div>
+
+  <div class="form-group">
+    <label for="fullName">Full Name</label>
+    <input
+      type="text"
+      id="fullName"
+      name="name"
+      placeholder="Enter your full name"
+      data-fs-field
+      required>
+    <span data-fs-error="name"></span>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Email Address</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      placeholder="Enter your email address"
+      data-fs-field
+      required>
+    <span data-fs-error="email"></span>
+  </div>
+
+  <div class="form-group">
+    <label for="subject">Enquiry Type</label>
+
+    <select
+      id="subject"
+      name="subject"
+      data-fs-field
+      required>
+
+      <option value="">Select an enquiry type</option>
+      <option>General Enquiry</option>
+      <option>Partnership Opportunity</option>
+      <option>Business Opportunity</option>
+      <option>Technology Services</option>
+      <option>Technical Support</option>
+      <option>Other</option>
+
+    </select>
+
+    <span data-fs-error="subject"></span>
+  </div>
+
+  <div class="form-group">
+    <label for="message">Your Message</label>
+
+    <textarea
+      id="message"
+      name="message"
+      rows="6"
+      placeholder="Tell us how we can help..."
+      data-fs-field
+      required></textarea>
+
+    <span data-fs-error="message"></span>
+  </div>
+
+  <button
+    type="submit"
+    class="contact-submit"
+    data-fs-submit-btn>
+    Send Enquiry <span>→</span>
+  </button>
+
+  <p class="form-disclaimer">
+    Your enquiry will be sent securely through our contact form service.
+  </p>
+
+</form>
+
+
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="Email Address"
+                placeholder="Enter your email address"
+                required>
+            </div>
+
+
+            <div class="form-group">
+              <label for="subject">Enquiry Type</label>
+
+              <select id="subject" name="Enquiry Type" required>
+                <option value="">Select an enquiry type</option>
+                <option>General Enquiry</option>
+                <option>Partnership Opportunity</option>
+                <option>Business Opportunity</option>
+                <option>Technology Services</option>
+                <option>Technical Support</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+
+              <textarea
+                id="message"
+                name="Message"
+                rows="6"
+                placeholder="Tell us how we can help..."
+                required></textarea>
+            </div>
+
+
+            <button type="submit" class="contact-submit">
+              Send Enquiry <span>→</span>
+            </button>
+
+            <p class="form-disclaimer">
+              Your email application may open to send this message.
+            </p>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- CLOSING CTA -->
+
+  <section class="contact-cta">
+    <div class="container">
+
+      <div class="contact-cta-content">
+        <span class="section-tag">BUILDING CONNECTIONS</span>
+
+        <h2>
+          The Future Begins With
+          <span>Great Conversations.</span>
+        </h2>
+
+        <p>
+          At Zenvora Tech Hub, we believe meaningful connections
+          can create possibilities and open new opportunities.
+        </p>
+
+        <a href="mailto:zenvoratechhub@gmail.com" class="contact-cta-button">
+          Email Zenvora Tech Hub <span>↗</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo footer-logo">
+          <span class="logo-mark">Z</span>
+          <span>Zenvora <strong>Tech Hub</strong></span>
+        </a>
+
+        <p>
+          Building the Future Through Technology.
+        </p>
+      </div>
+
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="innovation.html">Innovation</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h4>Ecosystem</h4>
+        <a href="https://zenvora11.vercel.app/">Zenvora</a>
+        <a href="ecosystem.html">Zenpay</a>
+        <a href="ecosystem.html">Zenchat</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h4>Connect</h4>
+        <a href="mailto:zenvoratechhub@gmail.com">
+          Email Us
+        </a>
+        <a href="index.html#contact">
+          Partnerships
+        </a>
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+      <p>
+        © <span id="year"></span> Zenvora Tech Hub.
+        All rights reserved.
+      </p>
+
+      <p>Building the Future Through Technology.</p>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="main.js"></script>
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("fullName").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const subject = document.getElementById("subject").value;
+  const message = document.getElementById("message").value.trim();
+
+  const emailSubject = encodeURIComponent(subject + " - Zenvora Tech Hub");
+
+  const emailBody = encodeURIComponent(
+    "Full Name: " + name + "\n" +
+    "Email Address: " + email + "\n\n" +
+    "Message:\n" + message
+  );
+
+  const gmailURL =
+    "https://mail.google.com/mail/?view=cm&fs=1" +
+    "&to=zenvoratechhub@gmail.com" +
+    "&su=" + emailSubject +
+    "&body=" + emailBody;
+
+  window.location.href = gmailURL;
+});
+
+
+
+<script>
+  window.formspree =
+    window.formspree ||
+    function () {
+      (formspree.q = formspree.q || []).push(arguments);
+    };
+
+  formspree('initForm', {
+    formElement: '#contactForm',
+    formId: 'mljndpwp'
+  });
+</script>
+
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+</body>
+</html>

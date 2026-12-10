@@ -265,57 +265,6 @@
     Your enquiry will be sent securely through our contact form service.
   </p>
 
-</form>
-
-
-
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input
-                type="email"
-                id="email"
-                name="Email Address"
-                placeholder="Enter your email address"
-                required>
-            </div>
-
-
-            <div class="form-group">
-              <label for="subject">Enquiry Type</label>
-
-              <select id="subject" name="Enquiry Type" required>
-                <option value="">Select an enquiry type</option>
-                <option>General Enquiry</option>
-                <option>Partnership Opportunity</option>
-                <option>Business Opportunity</option>
-                <option>Technology Services</option>
-                <option>Technical Support</option>
-                <option>Other</option>
-              </select>
-            </div>
-
-
-            <div class="form-group">
-              <label for="message">Your Message</label>
-
-              <textarea
-                id="message"
-                name="Message"
-                rows="6"
-                placeholder="Tell us how we can help..."
-                required></textarea>
-            </div>
-
-
-            <button type="submit" class="contact-submit">
-              Send Enquiry <span>→</span>
-            </button>
-
-            <p class="form-disclaimer">
-              Your email application may open to send this message.
-            </p>
-
-          </form>
 
         </div>
 
@@ -418,31 +367,6 @@
 
 
 <script src="main.js"></script>
-
-document.getElementById("contactForm").addEventListener("submit", function(event) {
-  event.preventDefault();
-
-  const name = document.getElementById("fullName").value.trim();
-  const email = document.getElementById("email").value.trim();
-  const subject = document.getElementById("subject").value;
-  const message = document.getElementById("message").value.trim();
-
-  const emailSubject = encodeURIComponent(subject + " - Zenvora Tech Hub");
-
-  const emailBody = encodeURIComponent(
-    "Full Name: " + name + "\n" +
-    "Email Address: " + email + "\n\n" +
-    "Message:\n" + message
-  );
-
-  const gmailURL =
-    "https://mail.google.com/mail/?view=cm&fs=1" +
-    "&to=zenvoratechhub@gmail.com" +
-    "&su=" + emailSubject +
-    "&body=" + emailBody;
-
-  window.location.href = gmailURL;
-});
 
 
 

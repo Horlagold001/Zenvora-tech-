@@ -1,495 +1,673 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#142D4E">
 
-    <title>Zenvora Tech Academy | Learn Technology</title>
+  <title>Zenvora Tech Academy | Zenvora Tech Hub</title>
 
-    <meta name="description" content="Learn practical technology skills with Zenvora Tech Academy. Explore beginner-friendly online coding courses and apply for admission.">
+  <meta name="description" content="Learn practical technology skills with Zenvora Tech Academy, an initiative of Zenvora Tech Hub.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Zenvora Tech Academy">
+  <meta property="og:description" content="Learn. Build. Create with Technology.">
+  <meta property="og:type" content="website">
 
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="responsive.css">
-    <link rel="stylesheet" href="academy .css">
-    
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="academy.css">
 </head>
 
-<body class="academy-page" >
+<body class="academy-page">
 
-<!-- HEADER -->
-<header class="site-header">
+  <!-- SHARED ZENVORA TECH HUB HEADER -->
+
+  <header class="site-header">
     <div class="container nav-wrapper">
 
-        <a href="index.html" class="brand">
-            <span class="brand-symbol">Z</span>
-            <span class="brand-name">Zenvora <span>Tech Hub</span></span>
+      <a href="index.html" class="brand">
+        <span class="brand-symbol">Z</span>
+        <span class="brand-name">
+          ZENVORA
+          <small>TECH HUB</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="ecosystem.html">Ecosystem</a>
+        <a href="services.html">Services</a>
+        <a href="innovation.html">Innovation</a>
+        <a href="academy.html" class="active">Tech Academy</a>
+        <a href="contact.html" class="nav-contact">
+          Let's Connect <span>↗️</span>
         </a>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-            ☰
-        </button>
-
-        <nav class="main-nav" id="navMenu">
-            <a href="index.html">Home</a>
-            <a href="index.html#about">About</a>
-            <a href="index.html#services">Services</a>
-            <a href="academy.html" class="active">Tech Academy</a>
-            <a href="index.html#contact" class="nav-contact">Let's Connect</a>
-        </nav>
+      </nav>
 
     </div>
-</header>
+  </header>
 
 
-<main>
+  <main>
 
-    <!-- HERO SECTION -->
-    <section class="academy-hero">
-        <div class="container">
+    <!-- ACADEMY HERO -->
 
-            <span class="academy-label">ZENvora TECH ACADEMY</span>
+    <section class="hero-section academy-hero">
 
-            <h1>Learn Today. <span>Build Tomorrow.</span></h1>
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
 
-            <p>
-                Start your technology journey with practical,
-                beginner-friendly online courses designed to help
-                you develop real digital skills.
-            </p>
+      <div class="container academy-hero-layout">
 
-            <div class="academy-hero-buttons">
-                <a href="#courses" class="button button-primary">Explore Courses</a>
-                <a href="#admission" class="button button-secondary">Apply for Admission</a>
-            </div>
+        <div class="hero-content">
+
+          <div class="hero-label">
+            <span class="status-dot"></span>
+            AN INITIATIVE OF ZENVORA TECH HUB
+          </div>
+
+          <h1>
+            Learn. Build.
+            <span>Create with Technology.</span>
+          </h1>
+
+          <p class="hero-description">
+            Develop practical digital skills through structured
+            technology lessons designed to help beginners
+            understand, create and grow.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#courses" class="button button-primary">
+              Explore Courses <span>→</span>
+            </a>
+
+            <a href="#admission" class="button button-outline">
+              Apply for Admission
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <span class="hero-note-line"></span>
+            Learn. Practise. Create. Grow.
+          </div>
 
         </div>
+
+        <div class="academy-hero-visual">
+
+          <div class="academy-orbit academy-orbit-one"></div>
+          <div class="academy-orbit academy-orbit-two"></div>
+
+          <div class="academy-visual-center">
+            <span>Z</span>
+            <small>ACADEMY</small>
+          </div>
+
+          <div class="academy-floating-card academy-card-one">
+            <span>01</span>
+            <div>
+              <strong>Learn</strong>
+              <small>Build your foundation</small>
+            </div>
+          </div>
+
+          <div class="academy-floating-card academy-card-two">
+            <span>02</span>
+            <div>
+              <strong>Practise</strong>
+              <small>Develop practical skills</small>
+            </div>
+          </div>
+
+          <div class="academy-floating-card academy-card-three">
+            <span>03</span>
+            <div>
+              <strong>Create</strong>
+              <small>Bring ideas to life</small>
+            </div>
+          </div>
+
+          <div class="academy-visual-caption">
+            Technology education for possibilities
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-bottom-line"></div>
+
     </section>
 
 
-    <!-- INTRODUCTION -->
-    <section class="academy-intro">
-        <div class="container">
+    <!-- ABOUT THE ACADEMY -->
 
-            <div class="academy-section-heading">
-                <span>ABOUT THE ACADEMY</span>
-                <h2>Technology Education for Everyone</h2>
-                <p>
-                    Zenvora Tech Academy is an online learning initiative
-                    under Zenvora Tech Hub, created to make technology
-                    education more accessible.
-                </p>
-            </div>
+    <section class="intro-section section-space">
 
-            <div class="academy-feature-grid">
+      <div class="container intro-layout">
 
-                <div class="academy-feature">
-                    <h3>Learn Online</h3>
-                    <p>Access recorded lessons and learn at a pace that works for you.</p>
-                </div>
+        <div class="section-heading">
+          <span class="eyebrow">ABOUT THE ACADEMY</span>
 
-                <div class="academy-feature">
-                    <h3>Practical Learning</h3>
-                    <p>Develop your skills through guided exercises and practical projects.</p>
-                </div>
+          <h2>
+            Building skills for
+            <span>a digital future.</span>
+          </h2>
+        </div>
 
-                <div class="academy-feature">
-                    <h3>Beginner Friendly</h3>
-                    <p>Start learning even if you have never written a line of code.</p>
-                </div>
+        <div class="intro-description">
 
-            </div>
+          <p>
+            Zenvora Tech Academy is an educational initiative
+            of Zenvora Tech Hub focused on introducing people
+            to technology and practical digital skills.
+          </p>
+
+          <p>
+            Our goal is to make technology learning more
+            accessible through structured lessons, practical
+            exercises and guided learning.
+          </p>
+
+          <a href="#admission" class="text-link">
+            Start your application <span>↗️</span>
+          </a>
 
         </div>
+
+      </div>
+
     </section>
 
 
     <!-- COURSES -->
-    <section class="academy-courses" id="courses">
-        <div class="container">
 
-            <div class="academy-section-heading">
-                <span>OUR COURSES</span>
-                <h2>Start Building Your Skills</h2>
-                <p>
-                    Begin with our introductory lessons and progress
-                    towards more advanced practical learning.
-                </p>
-            </div>
+    <section class="ecosystem-section section-space" id="courses">
 
-            <div class="academy-course-grid">
+      <div class="container">
 
-                <article class="academy-course-card">
+        <div class="section-top">
 
-                    <div class="course-tag">FREE INTRODUCTION</div>
+          <div>
+            <span class="eyebrow">OUR LEARNING PROGRAMMES</span>
 
-                    <h3>HTML & CSS – Getting Started</h3>
+            <h2>
+              Start learning.
+              <span>Build something real.</span>
+            </h2>
+          </div>
 
-                    <p>
-                        Discover how websites are structured and styled.
-                        This introductory learning experience is designed
-                        for complete beginners.
-                    </p>
-
-                    <ul>
-                        <li>Introduction to web development</li>
-                        <li>Understanding HTML</li>
-                        <li>Basic CSS styling</li>
-                        <li>Your first simple webpage</li>
-                    </ul>
-
-                    <a href="#admission" class="button button-secondary">
-                        Apply for Free Course
-                    </a>
-
-                </article>
-
-
-                <article class="academy-course-card featured-course">
-
-                    <div class="course-tag">COMPLETE COURSE · PAID</div>
-
-                    <h3>HTML & CSS – Website Design Fundamentals</h3>
-
-                    <p>
-                        Develop a stronger foundation in website development
-                        through structured recorded lessons and practical
-                        exercises.
-                    </p>
-
-                    <ul>
-                        <li>HTML structure and elements</li>
-                        <li>Links, images and forms</li>
-                        <li>CSS selectors and styling</li>
-                        <li>Colors, fonts and layouts</li>
-                        <li>Flexbox and CSS Grid</li>
-                        <li>Responsive website design</li>
-                        <li>Practical website project</li>
-                    </ul>
-
-                    <p class="course-note">
-                        Course fee and enrollment details will be communicated
-                        to applicants before payment.
-                    </p>
-
-                    <a href="#admission" class="button button-primary">
-                        Apply for Complete Course
-                    </a>
-
-                </article>
-
-            </div>
+          <p>
+            Begin with the fundamentals and progress towards
+            developing your own websites and digital projects.
+          </p>
 
         </div>
+
+
+        <div class="ecosystem-grid academy-course-grid">
+
+          <!-- FREE COURSE -->
+
+          <article class="ecosystem-card academy-course-card">
+
+            <div class="product-card-top">
+              <span class="product-number">01 / INTRODUCTORY COURSE</span>
+              <span class="product-arrow">↗️</span>
+            </div>
+
+            <div class="product-symbol">01</div>
+
+            <span class="academy-course-label">FREE LEARNING</span>
+
+            <h3>HTML & CSS Fundamentals</h3>
+
+            <p>
+              An introduction to website development.
+              Understand how web pages are structured
+              and styled using HTML and CSS.
+            </p>
+
+            <ul class="academy-course-list">
+              <li>Introduction to web development</li>
+              <li>HTML page structure</li>
+              <li>CSS styling fundamentals</li>
+              <li>Your first simple webpage</li>
+            </ul>
+
+            <div class="product-bottom">
+              <span class="product-status status-live">
+                Free course
+              </span>
+              <a href="#admission">Apply ↗️</a>
+            </div>
+
+          </article>
+
+
+          <!-- PAID COURSE -->
+
+          <article class="ecosystem-card academy-course-card academy-featured-course">
+
+            <div class="product-card-top">
+              <span class="product-number">02 / COMPLETE COURSE</span>
+              <span class="product-arrow">↗️</span>
+            </div>
+
+            <div class="product-symbol">02</div>
+
+            <span class="academy-course-label">FULL TRAINING</span>
+
+            <h3>Complete Website Design</h3>
+
+            <p>
+              A more comprehensive HTML and CSS learning
+              programme designed to take learners from
+              the basics towards building complete websites.
+            </p>
+
+            <ul class="academy-course-list">
+              <li>HTML and CSS in greater depth</li>
+              <li>Responsive website design</li>
+              <li>Website layouts and navigation</li>
+              <li>Practical website projects</li>
+            </ul>
+
+            <div class="product-bottom">
+              <span class="product-status status-progress">
+                Paid course
+              </span>
+              <a href="#admission">Apply ↗️</a>
+            </div>
+
+          </article>
+
+        </div>
+
+        <p class="academy-course-note">
+          Course fees and enrolment details for the complete
+          course will be communicated to applicants.
+        </p>
+
+      </div>
+
     </section>
 
 
-    <!-- HOW IT WORKS -->
-    <section class="academy-process">
-        <div class="container">
+    <!-- LEARNING APPROACH -->
 
-            <div class="academy-section-heading">
-                <span>HOW IT WORKS</span>
-                <h2>Your Learning Journey</h2>
-            </div>
+    <section class="services-section section-space">
 
-            <div class="academy-process-grid">
+      <div class="container">
 
-                <div class="process-item">
-                    <span>01</span>
-                    <h3>Apply</h3>
-                    <p>Complete the online admission form.</p>
-                </div>
+        <div class="section-top">
 
-                <div class="process-item">
-                    <span>02</span>
-                    <h3>Review</h3>
-                    <p>Our team reviews your application and contacts you.</p>
-                </div>
+          <div>
+            <span class="eyebrow">HOW LEARNING WORKS</span>
 
-                <div class="process-item">
-                    <span>03</span>
-                    <h3>Get Enrolled</h3>
-                    <p>Receive course instructions and enrollment information.</p>
-                </div>
+            <h2>
+              A simple path
+              <span>to developing skills.</span>
+            </h2>
+          </div>
 
-                <div class="process-item">
-                    <span>04</span>
-                    <h3>Start Learning</h3>
-                    <p>Follow the recorded lessons and complete practical exercises.</p>
-                </div>
-
-            </div>
+          <p>
+            Our planned learning approach focuses on
+            understanding concepts and applying them
+            through practical exercises.
+          </p>
 
         </div>
+
+
+        <div class="services-grid academy-process-grid">
+
+          <article class="service-item">
+            <span class="service-index">01</span>
+            <h3>Apply for Admission</h3>
+            <p>
+              Submit your application and select the course
+              you want to study.
+            </p>
+            <span class="service-arrow">↗️</span>
+          </article>
+
+          <article class="service-item">
+            <span class="service-index">02</span>
+            <h3>Learn Step by Step</h3>
+            <p>
+              Follow structured lessons and work through
+              the learning materials.
+            </p>
+            <span class="service-arrow">↗️</span>
+          </article>
+
+          <article class="service-item">
+            <span class="service-index">03</span>
+            <h3>Build Projects</h3>
+            <p>
+              Practise what you learn by developing
+              practical digital projects.
+            </p>
+            <span class="service-arrow">↗️</span>
+          </article>
+
+        </div>
+
+      </div>
+
     </section>
 
 
     <!-- ADMISSION FORM -->
-    <section class="academy-admission" id="admission">
-        <div class="container">
 
-            <div class="academy-section-heading">
-                <span>ONLINE ADMISSION</span>
-                <h2>Apply to Zenvora Tech Academy</h2>
-                <p>
-                    Take the first step towards developing your technology
-                    skills. Complete the form below to submit your application.
-                </p>
-            </div>
+    <section class="partnership-section section-space academy-admission-section" id="admission">
 
-            <div class="admission-form-wrapper">
+      <div class="container">
 
-                <form
-                    action="https://formspree.io/f/mljndpwp"
-                    method="POST"
-                    id="academyAdmissionForm"
-                >
+        <div class="academy-admission-heading">
 
-                    <input type="hidden" name="form_type" value="Zenvora Tech Academy Admission">
+          <span class="eyebrow">ONLINE ADMISSION</span>
 
-                    <div class="form-group">
-                        <label for="studentName">Full Name *</label>
-                        <input
-                            type="text"
-                            id="studentName"
-                            name="full_name"
-                            placeholder="Enter your full name"
-                            required
-                        >
-                    </div>
+          <h2>
+            Take your first step
+            <span>into technology.</span>
+          </h2>
 
-                    <div class="form-group">
-                        <label for="studentEmail">Email Address *</label>
-                        <input
-                            type="email"
-                            id="studentEmail"
-                            name="email"
-                            placeholder="Enter your email address"
-                            required
-                        >
-                    </div>
-
-                    <div class="form-group">
-                        <label for="studentCourse">Choose Your Course *</label>
-
-                        <select id="studentCourse" name="course" required>
-                            <option value="">Select a course</option>
-                            <option value="Free HTML and CSS Introduction">
-                                Free HTML & CSS Introduction
-                            </option>
-                            <option value="Paid HTML and CSS Complete Course">
-                                Paid HTML & CSS Complete Course
-                            </option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="experience">Previous Coding Experience *</label>
-
-                        <select id="experience" name="coding_experience" required>
-                            <option value="">Select your experience</option>
-                            <option value="Complete beginner">Complete beginner</option>
-                            <option value="Basic knowledge">I have basic knowledge</option>
-                            <option value="Some experience">I have some experience</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="device">What device will you use to learn? *</label>
-
-                        <select id="device" name="learning_device" required>
-                            <option value="">Select your device</option>
-                            <option value="Smartphone">Smartphone</option>
-                            <option value="Laptop">Laptop</option>
-                            <option value="Desktop computer">Desktop computer</option>
-                            <option value="Shared device">Shared device</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="internet">Do you have regular internet access? *</label>
-
-                        <select id="internet" name="internet_access" required>
-                            <option value="">Select an option</option>
-                            <option value="Yes">Yes</option>
-                            <option value="Sometimes">Sometimes</option>
-                            <option value="Limited access">Limited access</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="motivation">Why do you want to join the academy? *</label>
-
-                        <textarea
-                            id="motivation"
-                            name="reason_for_applying"
-                            rows="5"
-                            placeholder="Tell us briefly about your learning goals..."
-                            required
-                        ></textarea>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="guardianEmail">
-                            Parent/Guardian Email (if applicable)
-                        </label>
-
-                        <input
-                            type="email"
-                            id="guardianEmail"
-                            name="parent_guardian_email"
-                            placeholder="Optional"
-                        >
-                    </div>
-
-                    <label class="admission-consent">
-                        <input type="checkbox" name="application_confirmation" value="Confirmed" required>
-                        <span>
-                            I confirm that the information provided is accurate.
-                            If I am under 18, I will involve my parent or guardian
-                            in enrollment and payment decisions.
-                        </span>
-                    </label>
-
-                    <button type="submit" class="button button-primary admission-submit">
-                        Submit Application
-                    </button>
-
-                    <p class="form-disclaimer">
-                        Submitting this form is an application, not automatic
-                        admission or payment. Our team will contact you with
-                        the next steps.
-                    </p>
-
-                </form>
-
-            </div>
+          <p>
+            Complete the application form below.
+            Our team will review your application and
+            contact you with the next steps.
+          </p>
 
         </div>
-    </section>
 
 
-    <!-- FAQ -->
-    <section class="academy-faq">
-        <div class="container">
+        <div class="academy-form-wrapper">
 
-            <div class="academy-section-heading">
-                <span>FREQUENTLY ASKED QUESTIONS</span>
-                <h2>Questions About Learning</h2>
+          <form
+            action="https://formspree.io/f/mljndpwp"
+            method="POST"
+            class="academy-admission-form">
+
+            <input
+              type="hidden"
+              name="form_type"
+              value="Zenvora Tech Academy Admission">
+
+            <input
+              type="hidden"
+              name="_subject"
+              value="New Zenvora Tech Academy Admission Application">
+
+            <div class="academy-form-heading">
+              <h3>Admission Application</h3>
+              <p>Fields marked with * are required.</p>
             </div>
 
-            <div class="faq-item">
-                <h3>Do I need coding experience?</h3>
-                <p>No. Our introductory course is designed for beginners.</p>
+
+            <div class="academy-form-grid">
+
+              <div class="academy-form-group">
+                <label for="fullName">Full Name *</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="full_name"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required>
+              </div>
+
+
+              <div class="academy-form-group">
+                <label for="email">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email address"
+                  autocomplete="email"
+                  required>
+              </div>
+
+
+              <div class="academy-form-group">
+                <label for="course">Select Course *</label>
+                <select id="course" name="selected_course" required>
+                  <option value="">Choose a course</option>
+                  <option value="Free HTML and CSS Fundamentals">
+                    Free HTML & CSS Fundamentals
+                  </option>
+                  <option value="Complete Website Design">
+                    Complete Website Design (Paid)
+                  </option>
+                </select>
+              </div>
+
+
+              <div class="academy-form-group">
+                <label for="experience">Coding Experience *</label>
+                <select id="experience" name="coding_experience" required>
+                  <option value="">Select your experience</option>
+                  <option value="Complete beginner">Complete beginner</option>
+                  <option value="Some basic knowledge">Some basic knowledge</option>
+                  <option value="Already learning">Already learning</option>
+                </select>
+              </div>
+
+
+              <div class="academy-form-group">
+                <label for="device">Available Learning Device *</label>
+                <select id="device" name="learning_device" required>
+                  <option value="">Choose your device</option>
+                  <option value="Smartphone">Smartphone</option>
+                  <option value="Laptop">Laptop</option>
+                  <option value="Desktop computer">Desktop computer</option>
+                  <option value="More than one device">More than one device</option>
+                </select>
+              </div>
+
+
+              <div class="academy-form-group">
+                <label for="internet">Internet Access *</label>
+                <select id="internet" name="internet_access" required>
+                  <option value="">Select an option</option>
+                  <option value="Regular internet access">Regular internet access</option>
+                  <option value="Limited internet access">Limited internet access</option>
+                  <option value="Access when needed">Access when needed</option>
+                </select>
+              </div>
+
+
+              <div class="academy-form-group academy-full-width">
+                <label for="motivation">Why do you want to join the Academy? *</label>
+                <textarea
+                  id="motivation"
+                  name="reason_for_applying"
+                  rows="5"
+                  placeholder="Tell us briefly about your learning goals..."
+                  required></textarea>
+              </div>
+
+
+              <div class="academy-form-group academy-full-width">
+                <label for="guardianEmail">
+                  Parent or Guardian Email (if applicable)
+                </label>
+                <input
+                  type="email"
+                  id="guardianEmail"
+                  name="parent_guardian_email"
+                  placeholder="Optional">
+              </div>
+
             </div>
 
-            <div class="faq-item">
-                <h3>Are the lessons live or recorded?</h3>
-                <p>
-                    Our planned learning format is recorded lessons that
-                    students can follow at their own pace.
-                </p>
+
+            <div class="academy-form-consent">
+              <label>
+                <input type="checkbox" name="application_confirmation" value="Confirmed" required>
+                <span>
+                  I confirm that the information provided is accurate
+                  and understand that submitting this form is an
+                  application, not automatic admission.
+                </span>
+              </label>
             </div>
 
-            <div class="faq-item">
-                <h3>Can I learn with my smartphone?</h3>
-                <p>
-                    Yes. You can begin learning with a smartphone, although
-                    a laptop or desktop is recommended for practical website
-                    development.
-                </p>
-            </div>
 
-            <div class="faq-item">
-                <h3>Will I receive a certificate?</h3>
-                <p>
-                    Any certificate offered will be a Zenvora-issued
-                    certificate of completion. It is not currently an
-                    accredited academic qualification.
-                </p>
-            </div>
+            <button type="submit" class="button button-primary academy-submit-button">
+              Submit Application <span>→</span>
+            </button>
 
-            <div class="faq-item">
-                <h3>How do I get admitted?</h3>
-                <p>
-                    Submit the admission form. Our team will review your
-                    application and contact you about the next steps.
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- CONTACT CTA -->
-    <section class="academy-cta">
-        <div class="container">
-            <h2>Start Your Technology Journey</h2>
-
-            <p>
-                Take the first step towards learning practical digital skills
-                with Zenvora Tech Academy.
+            <p class="academy-form-disclaimer">
+              Applicants under 18 should involve a parent or guardian
+              in enrolment and any payment decisions.
             </p>
 
-            <a href="#admission" class="button button-primary">
-                Apply for Admission
-            </a>
+          </form>
+
         </div>
+
+      </div>
+
     </section>
 
-</main>
+
+    <!-- ACADEMY CTA -->
+
+    <section class="innovation-section section-space academy-cta">
+
+      <div class="container innovation-layout">
+
+        <div class="innovation-content">
+
+          <span class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</span>
+
+          <h2>
+            Every great idea
+            <span>starts with learning.</span>
+          </h2>
+
+          <p>
+            Take the opportunity to develop your technology
+            skills and explore what you can create.
+          </p>
+
+          <a href="#admission" class="button button-light">
+            Apply to the Academy <span>→</span>
+          </a>
+
+        </div>
+
+        <div class="innovation-visual">
+          <div class="innovation-ring ring-one"></div>
+          <div class="innovation-ring ring-two"></div>
+          <div class="innovation-core">Z</div>
+          <span class="innovation-point point-one"></span>
+          <span class="innovation-point point-two"></span>
+          <span class="innovation-point point-three"></span>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
 
 
-<!-- FOOTER -->
-<footer class="site-footer">
+  <!-- SHARED ZENVORA TECH HUB FOOTER -->
+
+  <footer class="site-footer">
+
     <div class="container">
 
-        <div class="footer-content">
+      <div class="footer-main">
 
-            <div class="footer-brand">
-                <a href="index.html" class="brand">
-                    <span class="brand-symbol">Z</span>
-                    <span class="brand-name">Zenvora <span>Tech Hub</span></span>
-                </a>
+        <div class="footer-brand">
 
-                <p>Building the Future Through Technology.</p>
-            </div>
+          <a href="index.html" class="brand footer-logo">
+            <span class="brand-symbol">Z</span>
+            <span class="brand-name">
+              ZENVORA
+              <small>TECH HUB</small>
+            </span>
+          </a>
 
-            <div class="footer-links">
-                <h3>Company</h3>
-                <a href="index.html">Home</a>
-                <a href="index.html#about">About Us</a>
-                <a href="index.html#services">Services</a>
-                <a href="academy.html">Tech Academy</a>
-            </div>
-
-            <div class="footer-links">
-                <h3>Connect</h3>
-                <a href="mailto:zenvoratechhub@gmail.com">Email Us</a>
-                <a href="index.html#contact">Contact</a>
-            </div>
+          <p>Building the Future Through Technology.</p>
 
         </div>
 
-        <div class="footer-bottom">
-            <p>&copy; <span id="currentYear">2026</span> Zenvora Tech Hub. All rights reserved.</p>
+
+        <div class="footer-links">
+
+          <h4>Company</h4>
+
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="innovation.html">Innovation</a>
+
         </div>
+
+
+        <div class="footer-links">
+
+          <h4>Our Programmes</h4>
+
+          <a href="academy.html">Tech Academy</a>
+          <a href="academy.html#courses">Courses</a>
+          <a href="academy.html#admission">Admission</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+          <h4>Connect</h4>
+
+          <a href="contact.html">Partnerships</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="mailto:zenvoratechhub@gmail.com">Email Us</a>
+
+        </div>
+
+      </div>
+
+
+      <div class="footer-bottom">
+
+        <p>
+          © <span id="year"></span> Zenvora Tech Hub. All rights reserved.
+        </p>
+
+        <p>Building possibilities through technology.</p>
+
+      </div>
 
     </div>
-</footer>
+
+  </footer>
 
 
-<script src="components.js" defer></script>
-<script src="main.js" defer></script>
-
-<script>
-    document.getElementById("currentYear").textContent =
-        new Date().getFullYear();
-</script>
+  <script src="components.js" defer></script>
+  <script src="main.js" defer></script>
 
 </body>
 </html>

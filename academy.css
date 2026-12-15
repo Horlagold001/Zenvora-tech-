@@ -1,0 +1,516 @@
+/* ==========================================
+   ZENVORA TECH ACADEMY
+   ACADEMY PAGE DESIGN
+========================================== */
+
+.academy-page {
+    padding-top: 96px;
+}
+
+/* HERO */
+
+.academy-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 110px 0;
+    color: #fff;
+    text-align: center;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(57,120,213,.25), transparent 35%),
+        linear-gradient(120deg, #0B1B30, #142D4E, #193D68);
+}
+
+.academy-hero .container {
+    max-width: 850px;
+}
+
+.academy-label {
+    display: inline-block;
+    color: #A9CBFF;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.academy-hero h1 {
+    color: #fff;
+    margin-bottom: 24px;
+}
+
+.academy-hero h1 span {
+    display: block;
+    color: #80B5FF;
+}
+
+.academy-hero p {
+    max-width: 680px;
+    margin: auto;
+    color: #C7D5E8;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.academy-hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 35px;
+}
+
+/* ACADEMY BUTTONS */
+
+.academy-page .button {
+    min-height: 50px;
+}
+
+.academy-page .button-primary {
+    background: #3978D5;
+    color: #fff;
+}
+
+.academy-page .button-secondary {
+    border: 1px solid #D8E5F7;
+    color: #142D4E;
+    background: #fff;
+}
+
+/* SECTION HEADINGS */
+
+.academy-section-heading {
+    max-width: 720px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.academy-section-heading > span {
+    display: block;
+    color: #3978D5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.academy-section-heading h2 {
+    margin-bottom: 18px;
+}
+
+.academy-section-heading p {
+    color: #64748B;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* INTRODUCTION */
+
+.academy-intro {
+    padding: 95px 0;
+    background: #fff;
+}
+
+.academy-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.academy-feature {
+    padding: 30px;
+    border: 1px solid #E4EAF2;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(20,45,78,.05);
+    transition: .3s ease;
+}
+
+.academy-feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(20,45,78,.10);
+}
+
+.academy-feature h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.academy-feature p {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* COURSES */
+
+.academy-courses {
+    padding: 100px 0;
+    background: #F4F7FB;
+}
+
+.academy-course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: stretch;
+    gap: 25px;
+}
+
+.academy-course-card {
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+    background: #fff;
+    border: 1px solid #E4EAF2;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(20,45,78,.06);
+}
+
+.featured-course {
+    border: 2px solid #3978D5;
+    box-shadow: 0 15px 40px rgba(57,120,213,.10);
+}
+
+.course-tag {
+    align-self: flex-start;
+    padding: 7px 12px;
+    border-radius: 30px;
+    color: #2865BC;
+    background: #EAF2FF;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.academy-course-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.academy-course-card > p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.academy-course-card ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.academy-course-card li {
+    position: relative;
+    padding: 9px 0 9px 25px;
+    color: #45566D;
+    font-size: 13px;
+    border-bottom: 1px solid #EEF1F5;
+}
+
+.academy-course-card li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #3978D5;
+    font-weight: 800;
+}
+
+.academy-course-card .button {
+    width: 100%;
+    margin-top: auto;
+}
+
+.course-note {
+    padding: 12px;
+    border-radius: 9px;
+    background: #F4F7FB;
+    font-size: 12px !important;
+}
+
+/* LEARNING PROCESS */
+
+.academy-process {
+    padding: 100px 0;
+    background: #fff;
+}
+
+.academy-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.process-item {
+    padding: 25px;
+    border-left: 2px solid #3978D5;
+    background: #F4F7FB;
+    border-radius: 0 12px 12px 0;
+}
+
+.process-item > span {
+    display: block;
+    color: #3978D5;
+    font-family: Manrope, sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.process-item h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.process-item p {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ADMISSION */
+
+.academy-admission {
+    padding: 100px 0;
+    background: #F4F7FB;
+}
+
+.admission-form-wrapper {
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    background: #fff;
+    border: 1px solid #E4EAF2;
+    box-shadow: 0 15px 45px rgba(20,45,78,.07);
+}
+
+.academy-page .form-group {
+    margin-bottom: 22px;
+}
+
+.academy-page .form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #142D4E;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.academy-page .form-group input,
+.academy-page .form-group select,
+.academy-page .form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #DCE4EF;
+    border-radius: 8px;
+    background: #fff;
+    color: #17263A;
+    font: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: .3s ease;
+}
+
+.academy-page .form-group input:focus,
+.academy-page .form-group select:focus,
+.academy-page .form-group textarea:focus {
+    border-color: #3978D5;
+    box-shadow: 0 0 0 3px rgba(57,120,213,.10);
+}
+
+.academy-page .form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.admission-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 25px 0;
+    color: #64748B;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.admission-consent input {
+    margin-top: 5px;
+    accent-color: #3978D5;
+    flex-shrink: 0;
+}
+
+.admission-submit {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.form-disclaimer {
+    margin-top: 18px;
+    color: #64748B;
+    font-size: 11px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* FAQ */
+
+.academy-faq {
+    padding: 100px 0;
+    background: #fff;
+}
+
+.academy-faq .container {
+    max-width: 900px;
+}
+
+.faq-item {
+    padding: 24px 0;
+    border-bottom: 1px solid #E4EAF2;
+}
+
+.faq-item h3 {
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.faq-item p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* CTA */
+
+.academy-cta {
+    padding: 85px 20px;
+    text-align: center;
+    background: linear-gradient(120deg, #0B1B30, #142D4E);
+}
+
+.academy-cta h2 {
+    color: #fff;
+    margin-bottom: 18px;
+}
+
+.academy-cta p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    color: #C7D5E8;
+    line-height: 1.9;
+}
+
+.academy-cta .button {
+    background: #3978D5;
+    color: #fff;
+}
+
+/* ACTIVE NAVIGATION */
+
+.main-nav a.active {
+    color: #3978D5;
+}
+
+/* FOOTER */
+
+.academy-page .site-footer {
+    margin-top: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .academy-feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .academy-process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .academy-course-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .academy-page {
+        padding-top: 96px;
+    }
+
+    .academy-hero {
+        padding: 75px 0;
+    }
+
+    .academy-hero h1 {
+        font-size: 39px;
+    }
+
+    .academy-hero p {
+        font-size: 14px;
+    }
+
+    .academy-hero-buttons {
+        flex-direction: column;
+    }
+
+    .academy-hero-buttons .button {
+        width: 100%;
+    }
+
+    .academy-intro,
+    .academy-courses,
+    .academy-process,
+    .academy-admission,
+    .academy-faq {
+        padding: 70px 0;
+    }
+
+    .academy-section-heading {
+        margin-bottom: 35px;
+    }
+
+    .academy-section-heading h2 {
+        font-size: 29px;
+    }
+
+    .academy-feature-grid,
+    .academy-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .academy-course-card {
+        padding: 25px;
+    }
+
+    .academy-course-card h3 {
+        font-size: 20px;
+    }
+
+    .admission-form-wrapper {
+        padding: 24px 18px;
+    }
+
+    .academy-cta h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .academy-hero h1 {
+        font-size: 33px;
+    }
+
+    .academy-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .academy-course-card {
+        padding: 20px;
+    }
+}

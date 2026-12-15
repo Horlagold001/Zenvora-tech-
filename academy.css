@@ -737,4 +737,22 @@
   }
 
 }
+.admission-notice {
+    background: #F4F7FB;
+    border-left: 4px solid #3978D5;
+    padding: 22px 25px;
+    border-radius: 10px;
+    margin: 25px 0;
+}
 
+.admission-notice h3 {
+    color: #142D4E;
+    margin-bottom: 10px;
+    font-family: 'Manrope', sans-serif;
+}
+
+.admission-notice p {
+    color: #64748B;
+    line-height: 1.8;
+    margin: 0;
+}

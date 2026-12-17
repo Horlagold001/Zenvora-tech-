@@ -22,6 +22,9 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="academy.css">
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/tom-select@2.4.3/dist/css/tom-select.css">
 </head>
 
 <body class="academy-page">
@@ -1146,6 +1149,26 @@
 
   <script src="components.js" defer></script>
   <script src="main.js" defer></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/tom-select@2.4.3/dist/js/tom-select.complete.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const countryElement = document.getElementById("country");
+
+  if (countryElement && !countryElement.tomselect) {
+    new TomSelect(countryElement, {
+      create: false,
+      searchField: ["text"],
+      placeholder: "Search or select your country",
+      maxOptions: 200,
+      allowEmptyOption: true
+    });
+  }
+
+});
+</script>
 
  <script>const countrySelect = document.getElementById("country");
 const stateGroup = document.getElementById("nigeria-state-group");

@@ -954,3 +954,154 @@
 .form-group[hidden] {
   display: none !important;
 }
+/* =================================
+   ACADEMY ADMISSION FORM IMPROVEMENT
+================================= */
+
+.academy-admission-form {
+  width: 100%;
+}
+
+.academy-form-heading {
+  margin-bottom: 30px;
+}
+
+.academy-form-heading h3 {
+  color: #142D4E;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.academy-form-heading p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.academy-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.academy-form-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+  gap: 9px;
+}
+
+.academy-form-group label {
+  color: #142D4E;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.academy-form-group input,
+.academy-form-group select,
+.academy-form-group textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 14px 15px;
+  border: 1px solid #D8E0EA;
+  border-radius: 9px;
+  background: #FFFFFF;
+  color: #26364A;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.academy-form-group input,
+.academy-form-group select {
+  min-height: 50px;
+}
+
+.academy-form-group textarea {
+  min-height: 145px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.academy-form-group input:focus,
+.academy-form-group select:focus,
+.academy-form-group textarea:focus {
+  border-color: #3978D5;
+  box-shadow: 0 0 0 3px rgba(57, 120, 213, 0.12);
+}
+
+.academy-form-group input::placeholder,
+.academy-form-group textarea::placeholder {
+  color: #9AA6B5;
+}
+
+.academy-full-width {
+  grid-column: 1 / -1;
+}
+
+.academy-character-counter {
+  display: block;
+  color: #718096;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.academy-character-counter.is-valid {
+  color: #198754;
+}
+
+.academy-form-group[hidden] {
+  display: none !important;
+}
+
+.academy-form-consent {
+  margin-top: 25px;
+  line-height: 1.7;
+}
+
+.academy-submit-button {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 22px;
+  font-weight: 600;
+}
+
+.academy-form-disclaimer {
+  margin-top: 15px;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 700px) {
+  .academy-form-grid {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .academy-full-width {
+    grid-column: auto;
+  }
+
+  .academy-form-heading h3 {
+    font-size: 22px;
+  }
+
+  .academy-form-group input,
+  .academy-form-group select,
+  .academy-form-group textarea {
+    font-size: 16px;
+  }
+
+  .academy-form-group input,
+  .academy-form-group select {
+    min-height: 52px;
+  }
+}
+

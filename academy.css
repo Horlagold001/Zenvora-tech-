@@ -1105,3 +1105,50 @@
   }
 }
 
+/* SEARCHABLE COUNTRY DROPDOWN */
+
+.academy-form-group .ts-wrapper {
+  width: 100%;
+  min-width: 0;
+}
+
+.academy-form-group .ts-control {
+  min-height: 50px;
+  padding: 14px 15px;
+  border: 1px solid #D8E0EA;
+  border-radius: 9px;
+  background: #FFFFFF;
+  color: #26364A;
+  font-family: inherit;
+  font-size: 14px;
+  box-shadow: none;
+}
+
+.academy-form-group .ts-wrapper.focus .ts-control {
+  border-color: #3978D5;
+  box-shadow: 0 0 0 3px rgba(57, 120, 213, 0.12);
+}
+
+.academy-form-group .ts-dropdown {
+  border: 1px solid #D8E0EA;
+  border-radius: 9px;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.academy-form-group .ts-dropdown .active {
+  background: #F0F5FC;
+  color: #142D4E;
+}
+
+.academy-form-group .ts-dropdown .option {
+  padding: 11px 15px;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .academy-form-group .ts-control {
+    min-height: 52px;
+    font-size: 16px;
+  }
+}

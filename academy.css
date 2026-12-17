@@ -775,3 +775,178 @@
     font-size: 16px;
     line-height: 1.9;
 }
+
+/* =========================================
+   ACADEMY COURSE AND TUITION UPDATES
+========================================= */
+
+.academy-course-price {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 18px 0;
+}
+
+.academy-course-price strong {
+    color: #142D4E;
+    font-family: 'Manrope', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.academy-course-price span {
+    color: #64748B;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.academy-course-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 22px 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(20, 45, 78, 0.10);
+}
+
+.academy-course-details span {
+    position: relative;
+    padding-left: 20px;
+    color: #52647A;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.academy-course-details span::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #3978D5;
+    font-weight: 800;
+}
+
+.academy-payment-note {
+    background: #F4F7FB;
+    border-left: 3px solid #3978D5;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.academy-payment-note strong {
+    display: block;
+    color: #142D4E;
+    font-family: 'Manrope', sans-serif;
+    margin-bottom: 6px;
+}
+
+.academy-payment-note p {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.academy-tuition-note {
+    max-width: 850px;
+    margin: 35px auto 0;
+    padding: 22px 25px;
+    background: #F4F7FB;
+    border-radius: 10px;
+    border-left: 4px solid #3978D5;
+}
+
+.academy-tuition-note strong {
+    display: block;
+    color: #142D4E;
+    font-family: 'Manrope', sans-serif;
+    margin-bottom: 8px;
+}
+
+.academy-tuition-note p {
+    color: #64748B;
+    line-height: 1.8;
+    font-size: 14px;
+    margin: 0;
+}
+
+.academy-course-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.academy-course-card .product-bottom {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.academy-course-card .academy-course-list {
+    margin-bottom: 10px;
+}
+
+.academy-online-intro {
+    max-width: 850px;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.academy-online-intro h2 {
+    color: #142D4E;
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(23px, 4vw, 32px);
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.academy-online-intro p {
+    color: #64748B;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.academy-certificate-section {
+    background: #F4F7FB;
+}
+
+.academy-admission-heading .admission-notice {
+    background: #F4F7FB;
+    border-left: 4px solid #3978D5;
+    padding: 22px 25px;
+    border-radius: 10px;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.academy-admission-heading .admission-notice h3 {
+    color: #142D4E;
+    font-family: 'Manrope', sans-serif;
+    margin-bottom: 10px;
+}
+
+.academy-admission-heading .admission-notice p {
+    color: #64748B;
+    line-height: 1.8;
+    margin: 0;
+}
+
+@media (max-width: 767px) {
+
+    .academy-course-price strong {
+        font-size: 24px;
+    }
+
+    .academy-tuition-note {
+        padding: 18px;
+        margin-top: 25px;
+    }
+
+    .academy-online-intro {
+        margin: 25px 0;
+    }
+
+    .academy-admission-heading .admission-notice {
+        padding: 18px;
+    }
+
+}
